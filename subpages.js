@@ -2,6 +2,13 @@ function toggleLanguage() {
     const isGreek = document.body.classList.toggle('lang-el');
     document.documentElement.lang = isGreek ? 'el' : 'en';
     document.querySelector('.language').textContent = isGreek ? 'EN' : 'ΕΛ';
+    localStorage.setItem('language', isGreek ? 'el' : 'en');
+}
+
+// Keep the toggle button in sync with the language applied by the
+// per-page bootstrap script that runs before the page renders.
+if (document.body.classList.contains('lang-el')) {
+    document.querySelector('.language').textContent = 'EN';
 }
 
 function toggleNavigation(button) {

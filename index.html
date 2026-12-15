@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="el">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -111,8 +111,7 @@
         body.lang-el .careers-cta[data-lang="el"] { display: grid !important; }
 
         body.lang-el .marquee-track[data-lang="el"],
-        body.lang-el .footer-bottom[data-lang="el"],
-        body.lang-el .social-links[data-lang="el"] { display: flex !important; }
+        body.lang-el .footer-bottom[data-lang="el"] { display: flex !important; }
 
         body.lang-el .nav-links a[data-lang="el"] { display: block !important; }
         body.lang-el button[data-lang="el"] { display: inline-block !important; }
@@ -740,16 +739,6 @@
         }
         .contact-block a:hover { color: var(--gold); }
 
-        .social-links { display: flex; gap: 12px; margin-top: 2rem; }
-        .social-links a {
-            width: 44px; height: 44px; border: 1px solid rgba(255,255,255,.1);
-            border-radius: 50%; display: flex; align-items: center; justify-content: center;
-            transition: all .3s;
-        }
-        .social-links a:hover { border-color: var(--gold); background: var(--gold); }
-        .social-links a svg { width: 16px; height: 16px; fill: rgba(255,255,255,.5); transition: fill .3s; }
-        .social-links a:hover svg { fill: var(--black); }
-
         /* Form */
         .contact-form { display: flex; flex-direction: column; gap: 1.5rem; }
         .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
@@ -989,7 +978,8 @@
         }
     </style>
 </head>
-<body class="lang-el">
+<body>
+    <script>if(localStorage.getItem('language')==='el'){document.body.classList.add('lang-el');document.documentElement.lang='el';}</script>
 
     <!-- Skip Nav -->
     <a href="#main" class="skip-nav">Skip to main content</a>
@@ -1024,7 +1014,7 @@
             <li><a href="projects.html" data-lang="en">Projects</a><a href="projects.html" data-lang="el">Έργα</a></li>
             <li><a href="#process" data-lang="en">Process</a><a href="#process" data-lang="el">Διαδικασία</a></li>
             <li><a href="#contact" data-lang="en">Contact</a><a href="#contact" data-lang="el">Επικοινωνία</a></li>
-            <li><a href="#" class="nav-lang" id="langToggle" onclick="toggleLang(event)">EN</a></li>
+            <li><a href="#" class="nav-lang" id="langToggle" onclick="toggleLang(event)">ΕΛ</a></li>
         </ul>
     </nav>
 
@@ -1633,13 +1623,6 @@
                     <h4>Hours</h4>
                     <p>Mon–Fri: 08:00 – 16:30</p>
                 </div>
-
-                <div class="social-links">
-                    <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
-                    <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
-                    <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
-                    <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48"/></svg></a>
-                </div>
             </div>
 
             <form class="contact-form reveal" action="https://formsubmit.co/info@groupg.gr" method="POST" id="contactForm">
@@ -1702,13 +1685,6 @@
                 <div class="contact-block">
                     <h4>Ωράριο</h4>
                     <p>Δευ–Παρ: 08:00 – 16:30</p>
-                </div>
-
-                <div class="social-links">
-                    <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
-                    <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
-                    <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
-                    <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48"/></svg></a>
                 </div>
             </div>
 
@@ -1797,9 +1773,6 @@
                 <ul>
                     <li><a href="tel:+302109327755">+30 210 932 7755</a></li>
                     <li><a href="mailto:info@groupg.gr">info@groupg.gr</a></li>
-                    <li><a href="#">Facebook</a></li>
-                    <li><a href="#">LinkedIn</a></li>
-                    <li><a href="#">Instagram</a></li>
                 </ul>
             </div>
         </div>
@@ -1834,9 +1807,6 @@
                 <ul>
                     <li><a href="tel:+302109327755">+30 210 932 7755</a></li>
                     <li><a href="mailto:info@groupg.gr">info@groupg.gr</a></li>
-                    <li><a href="#">Facebook</a></li>
-                    <li><a href="#">LinkedIn</a></li>
-                    <li><a href="#">Instagram</a></li>
                 </ul>
             </div>
         </div>
@@ -1878,12 +1848,20 @@
                 body.classList.remove('lang-el');
                 btn.textContent = 'ΕΛ';
                 document.documentElement.lang = 'en';
+                localStorage.setItem('language', 'en');
             } else {
                 body.classList.add('lang-el');
                 btn.textContent = 'EN';
                 document.documentElement.lang = 'el';
+                localStorage.setItem('language', 'el');
             }
         };
+
+        // Keep the toggle button in sync with the language applied by the
+        // bootstrap script that runs before the page renders.
+        if (document.body.classList.contains('lang-el')) {
+            document.getElementById('langToggle').textContent = 'EN';
+        }
 
         document.querySelectorAll('.footer-grid[data-lang]').forEach(function(footerGrid){
             var links = footerGrid.dataset.lang === 'en'
@@ -1971,7 +1949,9 @@
         document.querySelectorAll('a[href^="#"]').forEach(function(anchor){
             anchor.addEventListener('click', function(e){
                 e.preventDefault();
-                var target = document.querySelector(this.getAttribute('href'));
+                var href = this.getAttribute('href');
+                if (href.length <= 1) return;
+                var target = document.querySelector(href);
                 if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
             });
         });
